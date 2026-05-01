@@ -1,0 +1,50 @@
+llm:
+  model_name: "gpt-4"
+  temperature: 0.7
+  max_tokens: 4096
+  api_key: null
+  base_url: null
+
+embedding:
+  model_name: "text-embedding-ada-002"
+  dimension: 1536
+  api_key: null
+
+tree_search:
+  max_depth: 5
+  max_branches: 3
+  exploration_weight: 1.0
+  max_iterations: 100
+
+literature:
+  pdf_directory: "data/papers"
+  text_chunk_size: 1000
+  text_chunk_overlap: 200
+  supported_formats:
+    - ".pdf"
+    - ".txt"
+
+validation:
+  code_execution_timeout: 60
+  max_attempts: 3
+  enable_sandbox: true
+
+agent:
+  literature_reader:
+    max_references: 50
+    extract_keywords: true
+  knowledge_gap_detector:
+    similarity_threshold: 0.7
+    cross_discipline_weight: 1.5
+  hypothesis_generator:
+    max_hypotheses_per_gap: 3
+    novelty_threshold: 0.6
+  validator:
+    check_logical_consistency: true
+    check_empirical_feasibility: true
+    generate_validation_code: true
+
+log_level: "INFO"
+log_directory: null
+output_directory: "outputs"
+data_directory: "data"
