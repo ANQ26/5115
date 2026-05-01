@@ -1,5 +1,71 @@
 from .logger import Logger
 from .config import Config
 from .utils import Utils
+from .exceptions import (
+    HypothesisGeneratorException,
+    ConfigurationException,
+    LLMCallException,
+    LiteratureParsingException,
+    VectorStoreException,
+    KnowledgeGraphException,
+    TreeSearchException,
+    ValidationException,
+    CodeExecutionException,
+    ErrorHandler,
+    ErrorSeverity,
+    ErrorCategory,
+    RecoveryAction,
+    ErrorContext,
+    ErrorRecord,
+    with_error_handling,
+)
+from .progress import (
+    ProgressTracker,
+    ProgressBar,
+    TaskProgress,
+    ProgressUpdate,
+    TaskStatus,
+    ProgressStage,
+)
+from .result_manager import (
+    ResultManager,
+    HypothesisResult,
+    KnowledgeGapResult,
+    ExecutionSummary,
+    ResultFormat,
+    ResultStatus,
+)
 
-__all__ = ["Logger", "Config", "Utils"]
+__all__ = [
+    "Logger",
+    "Config",
+    "Utils",
+    "HypothesisGeneratorException",
+    "ConfigurationException",
+    "LLMCallException",
+    "LiteratureParsingException",
+    "VectorStoreException",
+    "KnowledgeGraphException",
+    "TreeSearchException",
+    "ValidationException",
+    "CodeExecutionException",
+    "ErrorHandler",
+    "ErrorSeverity",
+    "ErrorCategory",
+    "RecoveryAction",
+    "ErrorContext",
+    "ErrorRecord",
+    "with_error_handling",
+    "ProgressTracker",
+    "ProgressBar",
+    "TaskProgress",
+    "ProgressUpdate",
+    "TaskStatus",
+    "ProgressStage",
+    "ResultManager",
+    "HypothesisResult",
+    "KnowledgeGapResult",
+    "ExecutionSummary",
+    "ResultFormat",
+    "ResultStatus",
+]
